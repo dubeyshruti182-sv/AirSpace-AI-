@@ -1,0 +1,6 @@
+{
+  "name": "AirSpace AI",
+  "description": "Transform your room with AI-powered interior design.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
